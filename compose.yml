@@ -1,0 +1,33 @@
+name: talent-intelligence-lab
+
+services:
+  postgres:
+    image: postgres:18.4-alpine
+    container_name: talent-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:?Create a .env file from .env.example}
+      POSTGRES_USER: ${POSTGRES_USER:?Create a .env file from .env.example}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Create a .env file from .env.example}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 5s
+
+  app:
+    profiles: ["tools"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      TALENT_LAB_ROLES_CATALOG: /app/config/catalogs/roles.toml
+    command: ["roles"]
+
+volumes:
+  postgres_data:
