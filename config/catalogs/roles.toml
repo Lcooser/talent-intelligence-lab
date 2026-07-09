@@ -1,0 +1,116 @@
+# Cargos são dados de negócio: ficam fora do código Python para poderem evoluir
+# sem exigir alteração de classes ou regras técnicas.
+
+[[roles]]
+code = "ADMIN_ANALYST_L1"
+title = "Analista Administrativo 1"
+department = "Administrativo"
+job_family = "Administração"
+career_level = 1
+
+[[roles]]
+code = "ADMIN_ANALYST_L2"
+title = "Analista Administrativo 2"
+department = "Administrativo"
+job_family = "Administração"
+career_level = 2
+
+[[roles]]
+code = "ADMIN_ANALYST_L3"
+title = "Analista Administrativo 3"
+department = "Administrativo"
+job_family = "Administração"
+career_level = 3
+
+[[roles]]
+code = "SYSTEMS_ANALYST_L1"
+title = "Analista de Sistemas 1"
+department = "Tecnologia da Informação"
+job_family = "Sistemas"
+career_level = 1
+
+[[roles]]
+code = "SYSTEMS_ANALYST_L2"
+title = "Analista de Sistemas 2"
+department = "Tecnologia da Informação"
+job_family = "Sistemas"
+career_level = 2
+
+[[roles]]
+code = "SYSTEMS_ANALYST_L3"
+title = "Analista de Sistemas 3"
+department = "Tecnologia da Informação"
+job_family = "Sistemas"
+career_level = 3
+
+[[roles]]
+code = "LOGISTICS_ANALYST"
+title = "Analista Logístico"
+department = "Logística"
+job_family = "Logística"
+
+[[roles]]
+code = "DETAIL_DRAFTER"
+title = "Desenhista Detalhista"
+department = "Engenharia"
+job_family = "Desenho Técnico"
+
+[[roles]]
+code = "MECHANICAL_ENGINEER"
+title = "Engenheiro Mecânico"
+department = "Engenharia"
+job_family = "Engenharia Mecânica"
+
+[[roles]]
+code = "DATA_ANALYST"
+title = "Analista de Dados"
+department = "Dados"
+job_family = "Dados e Analytics"
+
+[[roles]]
+code = "BUSINESS_ANALYST"
+title = "Analista de Negócios"
+department = "Negócios"
+job_family = "Análise de Negócios"
+
+[[roles]]
+code = "HR_ANALYST"
+title = "Analista de RH"
+department = "Recursos Humanos"
+job_family = "Recursos Humanos"
+
+[[roles]]
+code = "FINANCIAL_ANALYST"
+title = "Analista Financeiro"
+department = "Financeiro"
+job_family = "Finanças"
+
+[[roles]]
+code = "CREDIT_ANALYST"
+title = "Analista de Crédito"
+department = "Crédito"
+job_family = "Crédito e Risco"
+
+[[roles]]
+code = "COMMERCIAL_ANALYST"
+title = "Analista Comercial"
+department = "Comercial"
+job_family = "Comercial"
+
+[[roles]]
+code = "MARKETING_ANALYST"
+title = "Analista de Marketing"
+department = "Marketing"
+job_family = "Marketing"
+
+[[roles]]
+code = "WELDER"
+title = "Soldador"
+department = "Fábrica"
+job_family = "Soldagem"
+
+[[roles]]
+code = "TOOLMAKER"
+title = "Ferramenteiro"
+department = "Fábrica"
+job_family = "Ferramentaria"
