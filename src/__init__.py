@@ -1,2 +1,3 @@
-def main() -> None:
-    print("Hello from talent-intelligence-lab!")
+"""Talent Intelligence Lab."""
+
+__version__ = "0.1.0"
